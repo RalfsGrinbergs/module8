@@ -32,3 +32,13 @@ SELECT * FROM teachers;
 -- ERROR 6:
 -- Column does not exist.
 SELECT phone_number FROM students;
+
+-- ERROR 7:
+-- courses credits is null
+INSERT INTO courses (course_id, course_name, credits)
+VALUES (7, 'TB3', NULL);
+
+-- ERROR 8:
+-- student name is null
+INSERT INTO students (id, name, email, age, course_id)
+VALUES(10, 'Tolam', 'email@gmail.com', NULL, 2);
